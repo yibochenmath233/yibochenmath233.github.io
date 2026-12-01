@@ -20,6 +20,6 @@ author_profile: true
 * **[14th School on Analysis and Geometry in Metric Spaces](https://sites.google.com/unitn.it/soagims-2026/home)** <span style="float: right;">Trento, Italy, Jun. 2026</span>
 * **[Westlake Winter School in GMT](https://its.westlake.edu.cn/info/1017/3222.htm)** <span style="float: right;">Hangzhou, China, Feb. 2026</span>
 * **[Finnish Mathematical Days 2026](https://www.jyu.fi/en/events/finnish-mathematical-days-2026)** <span style="float: right;">Jyväskylä, Finland, Jan. 2026</span> 
-* **Summer School in Geometry at USTC** <span style="float: right;">Hefei, China, Jul. 2024 & [2025](https://igp.ustc.edu.cn/2025/0403/c28836a679308/page.htm)</span>  
+* **Summer School in Geometry at USTC** <span style="float: right;">Hefei, China, Jul. [2024](https://igp.ustc.edu.cn/2024/0409/c28839a637608/page.htm) & [2025](https://igp.ustc.edu.cn/2025/0403/c28836a679308/page.htm)</span>  
 
 
