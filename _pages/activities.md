@@ -12,6 +12,7 @@ author_profile: true
 * **Student Seminar** <span style="float: right;">Padua, Italy</span><br>Talk: *Short-Time Existence and Uniqueness of the Ricci Flow* <span style="float: right;">Dec. 2024</span>
 
 ## Conferences & Schools
+* **[Short-term Program in GMT: Multiple-valued functions](https://its.westlake.edu.cn/info/1017/4267.htm)** <span style="float: right;">Hangzhou, China, Jan. 2027</span>
 * **[Young researchers in Ferrara: between Analysis and Geometry](https://sites.google.com/edu.unife.it/yrip/home)** <span style="float: right;">Ferrara, Italy, Oct. 2026</span>
 * **[Late Summer Conference in Geometric Analysis](https://homepage.univie.ac.at/luca.benatti/workshops/LateSummerConferenceInGeometricAnalysis/index.html)** <span style="float: right;">Padua, Italy, Aug. 2026</span>
 * **[The 35th Jyväskylä Summer School](https://warwick.ac.uk/fac/sci/maths/people/staff/filip_rindler/jyu2026/)**  <span style="float: right;">Jyväskylä, Finland, Aug. 2026</span> 
