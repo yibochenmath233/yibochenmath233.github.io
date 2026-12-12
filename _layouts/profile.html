@@ -26,7 +26,8 @@ layout: default
     <div class="page__inner-wrap">
       <section class="page__content">
         {% include profile-banner.html %}
-        <div class="i18n-en" lang="en">{{ content }}</div>
+        {% capture home_en %}{% include sections/home.md %}{% endcapture %}
+        <div class="i18n-en" lang="en">{{ home_en | markdownify }}</div>
         {% capture home_zh %}{% include sections/zh/home.md %}{% endcapture %}
         <div class="i18n-zh" lang="zh-CN">{{ home_zh | markdownify }}</div>
       </section>

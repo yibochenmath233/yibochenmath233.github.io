@@ -6,8 +6,8 @@ A bilingual Jekyll static site for my academic profile, publications, activities
 
 ## Editing the site
 
-- English home: `_pages/about.md`
-- English publications, activities and CV: `_includes/sections/`
+- English home, publications, activities and CV: `_includes/sections/`
+- Home page entry (front matter only): `_pages/about.md`
 - Chinese home, publications, activities and CV: `_includes/sections/zh/`
 - Shared banner: `_includes/profile-banner.html`
 - Bilingual navigation labels: `_data/navigation.yml`
