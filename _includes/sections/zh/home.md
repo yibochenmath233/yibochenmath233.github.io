@@ -17,6 +17,6 @@
 * 海森堡群中的一致/定量可求长问题（Uniform/Quantitative Rectifiability）
 * 海森堡群中的极小曲面、 Plateau 问题和等周问题
 
-<br>
+
 
 数学之外，我喜欢骑行与自行车DIY、汽车改装与DIY 、电子设备DIY；也喜欢[小猫](https://www.youtube.com/shorts/ybTS7c2NE9A)（虽然我自己没有...）。
