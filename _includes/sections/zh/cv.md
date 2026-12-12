@@ -1,7 +1,7 @@
 ## 教育经历
 {: #zh-education }
 
-- <span class="info-row"><span class="info-main"><strong><a href="https://www.jyu.fi/en">于韦斯屈莱大学</a> &amp; <a href="https://www.unipd.it/en">帕多瓦大学</a></strong> <small style="font-size: 12px;"><a href="https://dottorato.math.unipd.it/people/phd_students">2025/2026（第 41 届博士项目）</a></small></span><span class="info-meta">2025 年 9 月至今</span></span><br>
+- <span class="info-row"><span class="info-main"><strong><a href="https://www.jyu.fi/en">芬兰于韦斯屈莱大学</a> &amp; <a href="https://www.unipd.it/en">意大利帕多瓦大学</a></strong> <small style="font-size: 12px;"><a href="https://dottorato.math.unipd.it/people/phd_students">2025/2026（第 41 届博士项目）</a></small></span><span class="info-meta">2025 年 9 月至今</span></span><br>
   **数学博士在读（基于 [Cotutelle](https://www.unipd.it/en/dottorato/cotutela) 协议的双学位项目）**
   * 研究课题：Surfaces and Slices in Heisenberg Groups
   * 导师：<br>
@@ -28,11 +28,10 @@
 ## 学术活动
 {: #zh-cv-activities }
 
-* **参见[学术活动](#activities)**
+* **见[学术活动](#activities)**
 
 ## 技能与兴趣
 {: #zh-skills-interests }
 
 * **计算机技能：** Matlab、LaTeX、C++
 * **语言：** 中文（母语）、英语（B2）
-* **兴趣爱好：** 骑行与自行车组装、汽车改装与 DIY 维修、电子设备折腾、猫咪
