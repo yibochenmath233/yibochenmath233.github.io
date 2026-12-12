@@ -1,8 +1,8 @@
 ## Talks & Presentation
-* **Quasiconformal mappings Course Presentation** <span style="float: right;">Jyväskylä, Finland</span><br>Presentations: *Quasisymmetries and conformal dimension* <span style="float: right;">May. 2026</span>
-* **Fractal geometry and dynamical systems Course Presentation** <span style="float: right;">Jyväskylä, Finland</span><br>Presentations: *Dimensions of self-affine carpets* <span style="float: right;">Feb. 2026</span>
-* **Real analysis Course Presentation** <span style="float: right;">Jyväskylä, Finland</span><br>Presentations: *Tangent measures* <span style="float: right;">Nov. 2025</span>
-* **Student Seminar** <span style="float: right;">Padua, Italy</span><br>Talk: *Short-Time Existence and Uniqueness of the Ricci Flow* <span style="float: right;">Dec. 2024</span>
+* **Quasisymmetries and conformal dimension** <span style="float: right;">Jyväskylä, Finland</span><br>Quasiconformal mappings Course Presentation <span style="float: right;">May. 2026</span>
+* **Dimensions of self-affine carpets** <span style="float: right;">Jyväskylä, Finland</span><br>Fractal geometry and dynamical systems Course Presentation <span style="float: right;">Feb. 2026</span>
+* **Tangent measures** <span style="float: right;">Jyväskylä, Finland</span><br>Real analysis Course Presentation <span style="float: right;">Nov. 2025</span>
+* **Short-Time Existence and Uniqueness of the Ricci Flow** <span style="float: right;">Padua, Italy</span><br>Student Seminar <span style="float: right;">Dec. 2024</span>
 
 ## Conferences & Schools
 * **[Short-term Program in GMT: Multiple-valued functions](https://its.westlake.edu.cn/info/1017/4267.htm)** <span style="float: right;">Hangzhou, China, Jan. 2027</span>
