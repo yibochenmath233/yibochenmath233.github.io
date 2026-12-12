@@ -19,6 +19,9 @@
     height: 0;
     visibility: hidden;
   }
+  html[lang="zh-CN"] #site-nav .visible-links a[data-label-zh]::after {
+    content: attr(data-label-zh);
+  }
   {% for link in site.data.navigation.main %}
   body:has(#{{ link.section }}:target) #site-nav a[href="#{{ link.section }}"],
   {% endfor %}

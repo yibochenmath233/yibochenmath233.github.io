@@ -7,12 +7,16 @@ layout: default
 
   {% for item in site.data.navigation.main %}
     {% capture body_md %}{% include sections/{{ item.section }}.md %}{% endcapture %}
+    {% capture body_zh %}{% include sections/zh/{{ item.section }}.md %}{% endcapture %}
     <article id="{{ item.section }}" class="page profile-panel" tabindex="-1" aria-labelledby="{{ item.section }}-title">
       <div class="page__inner-wrap">
         <header>
-          <h1 class="page__title" id="{{ item.section }}-title">{{ item.heading | default: item.title | escape }}</h1>
+          <h1 class="page__title" id="{{ item.section }}-title"><span class="i18n-en" lang="en">{{ item.heading | default: item.title | escape }}</span><span class="i18n-zh" lang="zh-CN">{{ item.heading_zh | default: item.title_zh | escape }}</span></h1>
         </header>
-        <section class="page__content">{{ body_md | markdownify }}</section>
+        <section class="page__content">
+          <div class="i18n-en" lang="en">{{ body_md | markdownify }}</div>
+          <div class="i18n-zh" lang="zh-CN">{{ body_zh | markdownify }}</div>
+        </section>
       </div>
     </article>
   {% endfor %}
@@ -20,7 +24,12 @@ layout: default
   {% comment %}Home follows the other panels so :target ~ #home works without JavaScript.{% endcomment %}
   <article id="home" class="page profile-panel" tabindex="-1" aria-label="Home">
     <div class="page__inner-wrap">
-      <section class="page__content">{{ content }}</section>
+      <section class="page__content">
+        {% include profile-banner.html %}
+        <div class="i18n-en" lang="en">{{ content }}</div>
+        {% capture home_zh %}{% include sections/zh/home.md %}{% endcapture %}
+        <div class="i18n-zh" lang="zh-CN">{{ home_zh | markdownify }}</div>
+      </section>
     </div>
   </article>
 </div>

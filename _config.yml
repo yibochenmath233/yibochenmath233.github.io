@@ -1,9 +1,10 @@
 locale                   : "en-US"
 site_theme: "default"
 title                    : "Yibo Chen/陈奕伯"
+seo_title: "Yibo Chen | 陈奕伯 | Mathematics · 数学个人主页"
 title_separator          : "-"
 name                     : &name "Yibo Chen_Math"
-description              : &description "Personal academic website of Yibo Chen (陈奕伯). PhD student in Mathematics (数学 博士生) at University of Jyväskylä(JYU 于韦斯屈莱大学) and University of Padua(UNIPD 帕多瓦大学). Research in Geometric Measure Theory in sub-Riemannian geometry/Heisenberg groups(次黎曼几何/海森堡群上的几何测度论)."   # Update this with a general description of your site, this is the default if not overridden by a page
+description: "Yibo Chen (陈奕伯), mathematics PhD student at the University of Jyväskylä and University of Padua. 于韦斯屈莱大学与帕多瓦大学联合培养数学博士生，研究海森堡群、次黎曼几何与几何测度论。"
 url                      : https://yibochenmath233.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -12,10 +13,14 @@ repository: "yibochenmath233/yibochenmath233.github.io"
 # Personal profile
 author:
   name: "Chen Yibo (陈奕伯)"
+  name_zh: "陈奕伯 (Yibo Chen)"
   avatar: "https://yibochenmath233.github.io/images/YiboChen.jpg"
   bio: "PhD Student in Mathematics"
+  bio_zh: "数学博士生"
   location: "Jyväskylä, Finland & Padua, Italy"
+  location_zh: "芬兰，于韦斯屈莱 & 意大利，帕多瓦"
   employer: "Univ. of Jyväskylä & Univ. of Padua"
+  employer_zh: "于韦斯屈莱大学 & 帕多瓦大学"
   orcid: "https://orcid.org/0009-0002-4647-9857"
   linkedin: "yibo-chen-851207aa/"
   # Optional: uri, email, arxiv, googlescholar, github, zhihu, pronouns.
@@ -26,7 +31,8 @@ atom_feed:
 future: true
 
 # SEO Related
-google_site_verification :
+google_site_verification: "Y5sn-SXJjVVxWW8QBCOpqJrNVHaP91kEkypiVrz5gCQ"
+baidu_site_verification:
 bing_site_verification   :
 alexa_site_verification  :
 yandex_site_verification :

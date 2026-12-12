@@ -1,7 +1,6 @@
 {% include base_path %}
 
 <meta charset="utf-8">
-<meta name="google-site-verification" content="Y5sn-SXJjVVxWW8QBCOpqJrNVHaP91kEkypiVrz5gCQ" />
 
 {% include seo.html %}
 
@@ -11,6 +10,11 @@
 
 <script>
   document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  {% if page.layout == 'profile' %}
+  try {
+    if (localStorage.getItem('site-language') === 'zh-CN') document.documentElement.lang = 'zh-CN';
+  } catch (e) {}
+  {% endif %}
 </script>
 
 <!-- For all browsers -->

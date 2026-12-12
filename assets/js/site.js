@@ -1,5 +1,25 @@
 // Theme and mobile author links; navigation itself is CSS-only.
 const root = document.documentElement;
+
+// Language changes are local and keep the current hash/section.
+const languageItem = document.getElementById("language-toggle");
+const languageButton = languageItem?.querySelector("button");
+if (languageButton) {
+  function setLanguage(language) {
+    const chinese = language === "zh-CN";
+    root.lang = chinese ? "zh-CN" : "en";
+    languageButton.setAttribute("aria-label", chinese ? "Switch to English" : "Switch to Chinese / 切换至中文");
+    document.getElementById("site-nav")?.setAttribute("aria-label", chinese ? "主导航" : "Main");
+    document.getElementById("home")?.setAttribute("aria-label", chinese ? "首页" : "Home");
+  }
+  setLanguage(root.lang === "zh-CN" ? "zh-CN" : "en");
+  languageButton.addEventListener("click", () => {
+    const next = root.lang === "zh-CN" ? "en" : "zh-CN";
+    setLanguage(next);
+    try { localStorage.setItem("site-language", next); } catch {}
+  });
+  languageItem.hidden = false;
+}
 const themeIcon = document.getElementById("theme-icon");
 const themeButton = document.getElementById("theme-toggle");
 const systemTheme = window.matchMedia("(prefers-color-scheme: dark)");

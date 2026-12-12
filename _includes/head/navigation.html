@@ -5,6 +5,28 @@
   #site-nav .visible-links > li:first-child { font-weight: inherit; }
   .no-js #theme-toggle { display: none; }
 
+  /* Keep both translations in the generated HTML, with English as the fallback. */
+  html:not([lang="zh-CN"]) .i18n-zh,
+  html[lang="zh-CN"] .i18n-en { display: none !important; }
+  #language-toggle[hidden] { display: none !important; }
+  #site-nav #language-toggle button {
+    position: static;
+    display: block;
+    height: auto;
+    min-width: 2em;
+    margin: 0 0.75rem;
+    padding: 0.5rem 0;
+    background: transparent;
+    color: var(--global-masthead-link-color);
+    font: inherit;
+    line-height: inherit;
+    white-space: nowrap;
+    text-align: center;
+    cursor: pointer;
+  }
+  #site-nav #language-toggle button:hover { color: var(--global-masthead-link-color-hover); }
+  #site-nav #language-toggle button:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+
   @media (min-width: 925px) {
     /* Desktop header plus the original 2em gap above the content. */
     .sidebar.sticky { top: calc(5.5rem + 2px); padding-top: 0; }
@@ -18,7 +40,7 @@
       align-items: center;
       justify-content: space-between;
       gap: 0.25rem;
-      font-size: clamp(0.8125rem, 4vw, 1rem);
+      font-size: clamp(0.75rem, 3.65vw, 1rem);
     }
     #site-nav .visible-links > li { flex: none; white-space: nowrap; }
     #site-nav .visible-links a {
@@ -31,6 +53,18 @@
     }
     #site-nav .visible-links a[data-label]::after { overflow: hidden; }
     #site-nav #theme-toggle a { align-items: center; font-size: 1rem; }
+    #site-nav #language-toggle button {
+      margin: 0;
+      padding: 0;
+      min-width: 44px;
+      min-height: 44px;
+      line-height: 42px;
+    }
     #site-nav .visible-links a::before { display: none; }
+  }
+  @media (max-width: 390px) {
+    #site-nav .visible-links { gap: 0.15rem; }
+    #site-nav .visible-links a,
+    #site-nav #language-toggle button { min-width: 36px; }
   }
 </style>

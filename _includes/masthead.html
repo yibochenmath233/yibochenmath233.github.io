@@ -6,13 +6,18 @@
       <nav id="site-nav" class="greedy-nav" aria-label="Main">
         <ul class="visible-links">
           <li class="masthead__menu-item">
-            <a href="{{ profile_url }}#home" data-label="Home">Home</a>
+            <a href="{{ profile_url }}#home" data-label="Home" data-label-zh="首页"><span class="i18n-en" lang="en">Home</span><span class="i18n-zh" lang="zh-CN">首页</span></a>
           </li>
           {% for link in site.data.navigation.main %}
             <li class="masthead__menu-item">
-              <a href="{{ profile_url }}#{{ link.section }}" data-label="{{ link.title | escape }}">{{ link.title | escape }}</a>
+              <a href="{{ profile_url }}#{{ link.section }}" data-label="{{ link.title | escape }}" data-label-zh="{{ link.title_zh | escape }}"><span class="i18n-en" lang="en">{{ link.title | escape }}</span><span class="i18n-zh" lang="zh-CN">{{ link.title_zh | escape }}</span></a>
             </li>
           {% endfor %}
+          {% if page.layout == 'profile' %}
+          <li id="language-toggle" class="masthead__menu-item" hidden>
+            <button type="button" aria-label="Switch to Chinese / 切换至中文"><span class="i18n-en" lang="zh-CN">中文</span><span class="i18n-zh" lang="en">EN</span></button>
+          </li>
+          {% endif %}
           <li id="theme-toggle" class="masthead__menu-item">
             <a role="button" aria-labelledby="theme-icon"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true" title="toggle theme"></i></a>
           </li>

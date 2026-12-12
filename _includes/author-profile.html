@@ -9,17 +9,17 @@
     {% endif %}
   </div>
   <div class="author__content">
-    <h3 class="author__name">{{ author.name }}</h3>
+    <h3 class="author__name"><span class="i18n-en" lang="en">{{ author.name }}</span><span class="i18n-zh" lang="zh-CN">{{ author.name_zh | default: author.name }}</span></h3>
     {% if author.pronouns %}<p class="author__pronouns">{{ author.pronouns }}</p>{% endif %}
-    {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
+    {% if author.bio %}<p class="author__bio"><span class="i18n-en" lang="en">{{ author.bio }}</span><span class="i18n-zh" lang="zh-CN">{{ author.bio_zh | default: author.bio }}</span></p>{% endif %}
   </div>
   <div class="author__urls-wrapper">
-    <button class="btn btn--inverse">Follow</button>
+    <button class="btn btn--inverse"><span class="i18n-en" lang="en">Follow</span><span class="i18n-zh" lang="zh-CN">关注</span></button>
     <ul class="author__urls social-icons">
-      {% if author.location %}<li class="author__desktop"><i class="fas fa-fw fa-location-dot icon-pad-right" aria-hidden="true"></i>{{ author.location }}</li>{% endif %}
-      {% if author.employer %}<li class="author__desktop"><i class="fas fa-fw fa-building-columns icon-pad-right" aria-hidden="true"></i>{{ author.employer }}</li>{% endif %}
-      {% if author.uri %}<li><a href="{{ author.uri }}"><i class="fas fa-fw fa-link icon-pad-right" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].website_label | default: "Website" }}</a></li>{% endif %}
-      {% if author.email %}<li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].email_label | default: "Email" }}</a></li>{% endif %}
+      {% if author.location %}<li class="author__desktop"><i class="fas fa-fw fa-location-dot icon-pad-right" aria-hidden="true"></i><span class="i18n-en" lang="en">{{ author.location }}</span><span class="i18n-zh" lang="zh-CN">{{ author.location_zh | default: author.location }}</span></li>{% endif %}
+      {% if author.employer %}<li class="author__desktop"><i class="fas fa-fw fa-building-columns icon-pad-right" aria-hidden="true"></i><span class="i18n-en" lang="en">{{ author.employer }}</span><span class="i18n-zh" lang="zh-CN">{{ author.employer_zh | default: author.employer }}</span></li>{% endif %}
+      {% if author.uri %}<li><a href="{{ author.uri }}"><i class="fas fa-fw fa-link icon-pad-right" aria-hidden="true"></i><span class="i18n-en" lang="en">{{ site.data.ui-text[site.locale].website_label | default: "Website" }}</span><span class="i18n-zh" lang="zh-CN">网站</span></a></li>{% endif %}
+      {% if author.email %}<li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i><span class="i18n-en" lang="en">{{ site.data.ui-text[site.locale].email_label | default: "Email" }}</span><span class="i18n-zh" lang="zh-CN">电子邮箱</span></a></li>{% endif %}
       {% if author.arxiv %}<li><a href="{{ author.arxiv }}"><i class="ai ai-arxiv ai-fw icon-pad-right"></i>arXiv</a></li>{% endif %}
       {% if author.googlescholar %}<li><a href="{{ author.googlescholar }}"><i class="ai ai-google-scholar ai-fw icon-pad-right"></i>Google Scholar</a></li>{% endif %}
       {% if author.orcid %}<li><a href="{{ author.orcid }}"><i class="ai ai-orcid ai-fw icon-pad-right"></i>ORCID</a></li>{% endif %}

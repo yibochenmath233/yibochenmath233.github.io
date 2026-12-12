@@ -2,18 +2,23 @@
 
 Website: https://yibochenmath233.github.io/
 
-A Jekyll static site for my academic profile, publications, activities and CV.
+A bilingual Jekyll static site for my academic profile, publications, activities and CV.
 
 ## Editing the site
 
-- Home: `_pages/about.md`
-- Publications, activities and CV: `_includes/sections/`
-- Navigation: `_data/navigation.yml`
-- Profile and site metadata: `_config.yml`
+- English home: `_pages/about.md`
+- English publications, activities and CV: `_includes/sections/`
+- Chinese home, publications, activities and CV: `_includes/sections/zh/`
+- Shared banner: `_includes/profile-banner.html`
+- Bilingual navigation labels: `_data/navigation.yml`
+- Profile, translations and site metadata: `_config.yml`
 - Styling: `assets/css/` and `_sass/`
 - Icon classes: `assets/css/icons.css` (local fonts, limited to current and configured optional profile links)
 - Banner: responsive WebP files in `images/`
-- Theme and mobile profile menu: `assets/js/site.js`
+- Language, theme and mobile profile menu: `assets/js/site.js`
+- Search metadata: `_includes/seo.html`, `robots.txt`, and the Jekyll sitemap plugin
+
+Both languages are generated in the same static HTML. Language switching is local, with English as the default. Keep the two sets of Markdown content synchronized when updating the website.
 
 GitHub Pages publishes the site. For local development, run `bundle install` and `bundle exec jekyll serve`.
 
