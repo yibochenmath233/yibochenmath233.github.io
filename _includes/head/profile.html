@@ -30,4 +30,41 @@
     font-weight: 700;
     border-bottom: 2px solid currentColor;
   }
+
+  /* Information sections reclaim the unused right-hand template column.
+     Home and the sidebar keep their original dimensions. */
+  @media (min-width: 925px) {
+    #main > .profile-panel:not(#home) {
+      padding-right: clamp(0.75rem, 2vw, 2rem);
+    }
+  }
+
+  /* Each record owns its metadata; no floats can spill into another entry. */
+  .profile-panel .info-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) fit-content(40%);
+    align-items: start;
+    column-gap: 1rem;
+    row-gap: 0.125rem;
+  }
+  .profile-panel .info-main,
+  .profile-panel .info-meta {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .profile-panel .info-meta {
+    text-align: right;
+  }
+  @media (max-width: 768px) {
+    .profile-panel .info-row { grid-template-columns: minmax(0, 1fr); }
+    .profile-panel .info-meta {
+      text-align: left;
+      font-size: 0.9em;
+      font-style: italic;
+      margin-bottom: 0.25rem;
+    }
+  }
+  /* A grid is already block-level; suppress the obsolete line break after
+     CV headers while retaining the original line breaks inside each row. */
+  #cv .info-row + br { display: none; }
 </style>
