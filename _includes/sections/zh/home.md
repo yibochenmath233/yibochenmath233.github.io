@@ -5,7 +5,7 @@
 
 我所在的研究组是[几何测度论与调和分析](https://www.jyu.fi/en/research-groups/geometric-measure-theory-and-harmonic-analysis)研究组。
 
-我的导师是 [Katrin Fässler](https://kfaessler.wixsite.com/math)（于韦斯屈莱大学主要导师）、[Roberto Monti](https://www.math.unipd.it/~monti/)（帕多瓦大学导师）以及 [Tuomas Orponen](https://sites.google.com/view/tuomaths/)（于韦斯屈莱大学共同导师）。
+我的导师为：[Katrin Fässler](https://kfaessler.wixsite.com/math)（于韦斯屈莱大学主要导师）、[Roberto Monti](https://www.math.unipd.it/~monti/)（帕多瓦大学导师）和 [Tuomas Orponen](https://sites.google.com/view/tuomaths/)（于韦斯屈莱大学共同导师）。
 
 我的电子邮箱可在于韦斯屈莱大学的[官方个人主页](https://www.jyu.fi/en/people/yibo-chen)上找到。
 
