@@ -5,9 +5,9 @@
   **数学博士在读（基于 [Cotutelle](https://www.unipd.it/en/dottorato/cotutela) 协议的双学位项目）**
   * 研究课题：Surfaces and Slices in Heisenberg Groups
   * 导师：<br>
-    [Katrin Fässler](https://kfaessler.wixsite.com/math)（主要导师，[JYU](https://www.jyu.fi/en)）<br>
-    [Roberto Monti](https://www.math.unipd.it/~monti/)（导师，[UniPD](https://www.unipd.it/en)）<br>
-    [Tuomas Orponen](https://sites.google.com/view/tuomaths/)（共同导师，[JYU](https://www.jyu.fi/en)）
+    [Katrin Fässler](https://kfaessler.wixsite.com/math)（于韦斯屈莱大学主要导师）<br>
+    [Roberto Monti](https://www.math.unipd.it/~monti/)（帕多瓦大学导师）<br>
+    [Tuomas Orponen](https://sites.google.com/view/tuomaths/)（于韦斯屈莱大学共同导师）
 
 - <span class="info-row"><span class="info-main"><strong><a href="https://www.unipd.it/en">帕多瓦大学（Università degli Studi di Padova）</a></strong></span><span class="info-meta">2022 年 10 月 — 2025 年 2 月</span></span><br>
   **数学理学硕士**
