@@ -11,7 +11,7 @@ You can find my email on my JYU's official website: [https://www.jyu.fi/en/peopl
 ### Research Interests
 I am interested in **Geometric Analysis**, including: **Geometric Measure Theory, Metric Geometry, and Calculus of Variation**. I am currently working in the following areas:
 * Uniform/Quantitative rectifiability in Heisenberg groups
-* Minimal surfaces/Plateau problems in Heisenberg groups
+* Minimal surfaces/Plateau problems and Isoperimetric problem in Heisenberg groups
 <br>
 
 Outside of mathematics, I enjoy cycling and custom bike building, automotive tuning and DIY mechanics, electronics tinkering, and spending time with [cats](https://www.youtube.com/shorts/ybTS7c2NE9A) (even though I don't have one).
