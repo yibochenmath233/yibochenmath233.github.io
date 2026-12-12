@@ -4,3 +4,7 @@
 
 ## PUBLICATIONS
 {: #published-articles }
+
+## THESES
+* **Master's thesis (2025):** [Plateau's Problem for Integral Currents](https://www.math.unipd.it/~monti/tesi/yibo_chen.pdf)
+* **Bachelor's thesis (2022):** Some Generalizations about Integrals: Riemann Integrals, Stieltjes Integrals, Lebesgue Integrals, and Calculus on Manifolds

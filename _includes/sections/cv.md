@@ -11,7 +11,6 @@
 - <span class="info-row"><span class="info-main"><strong><a href="https://www.unipd.it/en">University of Padua (Università degli Studi di Padova)</a></strong></span><span class="info-meta">Oct. 2022 - Feb. 2025</span></span><br>
   **Master of Science in Mathematics**
   * Final grade: 110/110 
-  * Thesis: [Plateau's Problem for Integral Currents](https://www.math.unipd.it/~monti/tesi/yibo_chen.pdf)
   * Supervisor: [Roberto Monti](https://www.math.unipd.it/~monti/)
 
 - <span class="info-row"><span class="info-main"><strong><a href="https://www.helsinki.fi/en">University of Helsinki</a></strong></span><span class="info-meta">Aug. 2023 - May 2024</span></span><br>
@@ -21,7 +20,6 @@
 - <span class="info-row"><span class="info-main"><strong><a href="https://www.hunau.edu.cn/">Hunan Agricultural University (湖南农业大学)</a></strong></span><span class="info-meta">Sep. 2018 - Jun. 2022</span></span><br>
   **Bachelor of Science in Information and Computing Science**
   * GPA: 84.58/100
-  * Thesis: Some Generalizations about Integrals: Riemann Integrals, Stieltjes Integrals, Lebesgue Integrals, and Calculus on Manifolds
   * Supervisor: [Jiankai Xu (许建开)](https://mathscinet.ams.org/mathscinet/MRAuthorID/870213)
     
 ## Academic Activities
