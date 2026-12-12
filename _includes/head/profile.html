@@ -2,11 +2,16 @@
   /* Each target starts at the same place below the fixed menu and mobile profile. */
   html { scroll-behavior: auto; scrollbar-gutter: stable; }
   .profile-panel { scroll-margin-top: 20rem; }
+  /* Preserve the original spacing above the banner without an empty heading. */
+  #home .page__content { margin-top: 0.78rem; }
   .profile-panel:not(#home):not(:target),
   .profile-panel:target ~ #home { display: none; }
 
   /* Reserve the bold label width and underline before the selection changes. */
-  #site-nav .visible-links a[href^="#"] { border-bottom: 2px solid transparent; }
+  #site-nav .visible-links a[href^="#"] {
+    border-bottom: 2px solid transparent;
+    transition-property: color;
+  }
   #site-nav .visible-links a[data-label]::after {
     content: attr(data-label);
     display: block;
