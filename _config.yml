@@ -12,13 +12,13 @@ repository: "yibochenmath233/yibochenmath233.github.io"
 
 # Personal profile
 author:
-  name: "Chen Yibo (陈奕伯)"
+  name: "Yibo Chen (陈奕伯)"
   name_zh: "陈奕伯 (Yibo Chen)"
   avatar: "https://yibochenmath233.github.io/images/YiboChen.jpg"
   bio: "PhD Student in Mathematics"
-  bio_zh: "数学博士生"
+  bio_zh: "基础数学博士生"
   location: "Jyväskylä, Finland & Padua, Italy"
-  location_zh: "芬兰，于韦斯屈莱 & 意大利，帕多瓦"
+  location_zh: "芬兰于韦斯屈莱 & 意大利帕多瓦"
   employer: "Univ. of Jyväskylä & Univ. of Padua"
   employer_zh: "于韦斯屈莱大学 & 帕多瓦大学"
   orcid: "https://orcid.org/0009-0002-4647-9857"
