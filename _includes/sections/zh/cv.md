@@ -3,7 +3,7 @@
 
 - <span class="info-row"><span class="info-main"><strong><a href="https://www.jyu.fi/en">于韦斯屈莱大学</a> &amp; <a href="https://www.unipd.it/en">帕多瓦大学</a></strong> <small style="font-size: 12px;"><a href="https://dottorato.math.unipd.it/people/phd_students">2025/2026（第 41 届博士项目）</a></small></span><span class="info-meta">2025 年 9 月至今</span></span><br>
   **数学博士在读（基于 [Cotutelle](https://www.unipd.it/en/dottorato/cotutela) 协议的双学位项目）**
-  * 研究课题：海森堡群中的曲面与切片（Surfaces and Slices in Heisenberg Groups）
+  * 研究课题：Surfaces and Slices in Heisenberg Groups
   * 导师：<br>
     [Katrin Fässler](https://kfaessler.wixsite.com/math)（主要导师，[JYU](https://www.jyu.fi/en)）<br>
     [Roberto Monti](https://www.math.unipd.it/~monti/)（导师，[UniPD](https://www.unipd.it/en)）<br>
