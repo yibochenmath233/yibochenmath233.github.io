@@ -10,5 +10,7 @@
 ## 学位论文
 {: #zh-theses }
 
-* **硕士学位论文（2025）：** [Plateau's Problem for Integral Currents](https://www.math.unipd.it/~monti/tesi/yibo_chen.pdf)
-* **本科学位论文（2022）：** 有关积分的一些推广：Riemann 积分、Stieltjes 积分、Lebesgue 积分及流形上的微积分
+* **硕士学位论文（2025）：** [Plateau's Problem for Integral Currents](https://www.math.unipd.it/~monti/tesi/yibo_chen.pdf)<br>
+  导师：[Roberto Monti](https://www.math.unipd.it/~monti/)
+* **本科学位论文（2022）：** 有关积分的一些推广：Riemann 积分、Stieltjes 积分、Lebesgue 积分及流形上的微积分<br>
+  导师：[许建开（Jiankai Xu）](https://mathscinet.ams.org/mathscinet/MRAuthorID/870213)
