@@ -1,0 +1,26 @@
+---
+layout: default
+---
+
+<div id="main" role="main">
+  {% include sidebar.html %}
+
+  {% for item in site.data.navigation.main %}
+    {% capture body_md %}{% include sections/{{ item.section }}.md %}{% endcapture %}
+    <article id="{{ item.section }}" class="page profile-panel" tabindex="-1" aria-labelledby="{{ item.section }}-title">
+      <div class="page__inner-wrap">
+        <header>
+          <h1 class="page__title" id="{{ item.section }}-title">{{ item.heading | default: item.title | escape }}</h1>
+        </header>
+        <section class="page__content">{{ body_md | markdownify }}</section>
+      </div>
+    </article>
+  {% endfor %}
+
+  {% comment %}Home follows the other panels so :target ~ #home works without JavaScript.{% endcomment %}
+  <article id="home" class="page profile-panel" tabindex="-1" aria-label="Home">
+    <div class="page__inner-wrap">
+      <section class="page__content">{{ content }}</section>
+    </div>
+  </article>
+</div>

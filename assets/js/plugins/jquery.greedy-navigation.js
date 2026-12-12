@@ -82,5 +82,12 @@ $btn.on('click', function () {
   $hlinks.toggleClass('hidden');
   $(this).toggleClass('close');
 });
+// A same-document link moves focus out of the menu without reloading it.
+$nav.on('focusout', function (event) {
+  if (event.relatedTarget && !this.contains(event.relatedTarget)) {
+    $hlinks.addClass('hidden');
+    $btn.removeClass('close');
+  }
+});
 
 updateNav();

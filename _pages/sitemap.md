@@ -11,8 +11,8 @@ author_profile: true
 
 <h2>Pages</h2>
 <ul>
-  <li><a href="{{ base_path }}/">Home</a></li>
+  <li><a href="{{ base_path }}/#home">Home</a></li>
   {% for link in site.data.navigation.main %}
-    <li><a href="{{ link.url | relative_url }}">{{ link.title | escape }}</a></li>
+    <li><a href="{{ base_path }}/#{{ link.section }}">{{ link.title | escape }}</a></li>
   {% endfor %}
 </ul>

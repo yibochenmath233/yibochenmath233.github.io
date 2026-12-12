@@ -1,10 +1,9 @@
-# main links links
+# Each section corresponds to a Markdown file in _includes/sections.
 main:
-  - title: "Publications"
-    url: /publications/
-
-  - title: "Activities"
-    url: /activities/
-
-  - title: "CV"
-    url: /cv/
+  - title: Publications
+    section: publications
+  - title: Activities
+    section: activities
+    heading: Academic Activities
+  - title: CV
+    section: cv

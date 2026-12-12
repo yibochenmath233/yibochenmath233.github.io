@@ -1,14 +1,3 @@
----
-layout: single
-title: "CV"
-permalink: /cv/
-author_profile: true
-redirect_from:
-  - /resume
----
-
-{% include base_path %}
-
 ## Education
 
 - **[University of Jyväskylä](https://www.jyu.fi/en) & [University of Padua](https://www.unipd.it/en)** <small style="font-size: 12px;">[2025/2026 (XLI ciclo)](https://dottorato.math.unipd.it/people/phd_students)</small> <span style="float: right;">Sep. 2025 - Present</span><br>
@@ -36,7 +25,7 @@ redirect_from:
   * Supervisor: [Jiankai Xu (许建开)](https://mathscinet.ams.org/mathscinet/MRAuthorID/870213)
     
 ## Academic Activities
-* **See [Academic Activities](/activities/)**
+* **See [Academic Activities](#activities)**
   
 ## Skills & Interests
 * **Computer Skills:** Matlab, Latex, C++

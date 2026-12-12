@@ -1,0 +1,31 @@
+<style>
+  /* Each target starts at the same place below the fixed menu and mobile profile. */
+  html { scroll-behavior: auto; scrollbar-gutter: stable; }
+  .profile-panel { scroll-margin-top: 20rem; }
+  .profile-panel:not(#home):not(:target),
+  .profile-panel:target ~ #home { display: none; }
+
+  /* Reserve the bold label width and underline before the selection changes. */
+  #site-nav .visible-links a[href^="#"] { border-bottom: 2px solid transparent; }
+  #site-nav .visible-links a[data-label]::after {
+    content: attr(data-label);
+    display: block;
+    font-weight: 700;
+    height: 0;
+    visibility: hidden;
+  }
+  {% for link in site.data.navigation.main %}
+  body:has(#{{ link.section }}:target) #site-nav a[href="#{{ link.section }}"],
+  {% endfor %}
+  body:not(:has(.profile-panel:not(#home):target)) #site-nav a[href="#home"] {
+    color: var(--global-text-color);
+    font-weight: 700;
+    border-bottom: 2px solid currentColor;
+  }
+
+  /* Keep every link accessible even without the theme's mobile menu script. */
+  .no-js #site-nav button, .no-js #theme-toggle { display: none; }
+  .no-js #site-nav .visible-links { display: flex; flex-wrap: wrap; }
+  .no-js #site-nav a { margin: 0 0.5rem; }
+  @media (max-width: 700px) { .no-js body { padding-top: 7rem; } }
+</style>

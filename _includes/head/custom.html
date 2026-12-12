@@ -19,4 +19,8 @@
 <link rel="icon" href="/images/favicon.ico"/>
 <meta name="theme-color" content="var(--global-bg-color)"/>
 
+{% if page.layout == 'profile' %}
+  {% include head/profile.html %}
+{% endif %}
+
 <!-- end custom head snippets -->
