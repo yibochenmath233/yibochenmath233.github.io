@@ -22,7 +22,7 @@
 - <span class="info-row"><span class="info-main"><strong><a href="https://www.hunau.edu.cn/">湖南农业大学</a></strong></span><span class="info-meta">2018 年 9 月 — 2022 年 6 月</span></span><br>
   **信息与计算科学理学学士**
   * GPA：84.58/100
-  * 学位论文：Some Generalizations about Integrals: Riemann Integrals, Stieltjes Integrals, Lebesgue Integrals, and Calculus on Manifolds
+  * 学位论文：有关积分的一些推广：Riemann 积分、Stieltjes 积分、Lebesgue 积分及流形上的微积分
   * 导师：[许建开（Jiankai Xu）](https://mathscinet.ams.org/mathscinet/MRAuthorID/870213)
 
 ## 学术活动
