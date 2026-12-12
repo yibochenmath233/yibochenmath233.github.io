@@ -1,7 +1,7 @@
 # 欢迎！
 {: #zh-welcome }
 
-我是[于韦斯屈莱大学](https://www.jyu.fi/en)与[帕多瓦大学](https://www.unipd.it/en)联合培养的数学博士生（基于 [Cotutelle](https://www.unipd.it/en/dottorato/cotutela) 协议的双学位项目）。
+我是[芬兰于韦斯屈莱大学](https://www.jyu.fi/en)与[意大利帕多瓦大学](https://www.unipd.it/en)联合培养的数学博士生（基于 [Cotutelle](https://www.unipd.it/en/dottorato/cotutela) 协议的双学位项目）。
 
 我所在的研究组是[几何测度论与调和分析](https://www.jyu.fi/en/research-groups/geometric-measure-theory-and-harmonic-analysis)研究组。
 
@@ -12,11 +12,11 @@
 ### 研究方向
 {: #zh-research-interests }
 
-我对**几何分析**感兴趣，包括**几何测度论、度量几何和变分法**。目前主要研究以下方向：
+我主要做**几何分析**，包括**海森堡群、几何测度论、度量几何以及几何变分问题**。主要研究方向如下：
 
-* 海森堡群中的一致可求长性与定量可求长性（Uniform/Quantitative Rectifiability）
-* 海森堡群中的极小曲面与 Plateau 问题
+* 海森堡群中的一致/定量可求长问题（Uniform/Quantitative Rectifiability）
+* 海森堡群中的极小曲面、 Plateau 问题和等周问题
 
 <br>
 
-数学之外，我喜欢骑行与自行车组装、汽车改装与 DIY 维修、电子设备折腾，也喜欢和[猫咪](https://www.youtube.com/shorts/ybTS7c2NE9A)相处（虽然我自己没有养猫）。
+数学之外，我喜欢骑行与自行车DIY、汽车改装与DIY 、电子设备DIY；也喜欢[小猫](https://www.youtube.com/shorts/ybTS7c2NE9A)（虽然我自己没有...）。
