@@ -1,0 +1,54 @@
+/*!
+ * Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com
+ * Copyright 2024 Fonticons, Inc.
+ * License: https://fontawesome.com/license/free
+ * Icons: CC BY 4.0; fonts: SIL OFL 1.1; code: MIT.
+ * Academicons: https://jpswalsh.github.io/academicons/
+ * Original font files retained unmodified; only in-use CSS classes are listed.
+ */
+@font-face {
+  font-family: "Font Awesome 6 Free";
+  font-style: normal;
+  font-weight: 900;
+  font-display: block;
+  src: url("../webfonts/fa-solid-900.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Font Awesome 6 Brands";
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url("../webfonts/fa-brands-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Academicons";
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url("../fonts/academicons.ttf") format("truetype");
+}
+.fa, .fas, .fab, .fa-solid, .fa-brands, .ai {
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+  display: inline-block;
+  font-style: normal;
+  font-variant: normal;
+  text-rendering: auto;
+  line-height: 1;
+}
+.fa, .fas, .fa-solid { font-family: "Font Awesome 6 Free"; font-weight: 900; }
+.fab, .fa-brands { font-family: "Font Awesome 6 Brands"; font-weight: 400; }
+.ai { font-family: "Academicons"; font-weight: 400; }
+.fa-fw, .ai-fw { text-align: center; width: 1.25em; }
+.fa-sun::before { content: "\f185"; }
+.fa-moon::before { content: "\f186"; }
+.fa-location-dot::before { content: "\f3c5"; }
+.fa-building-columns::before { content: "\f19c"; }
+.fa-link::before { content: "\f0c1"; }
+.fa-envelope::before { content: "\f0e0"; }
+.fa-github::before { content: "\f09b"; }
+.fa-linkedin::before { content: "\f08c"; }
+.fa-zhihu::before { content: "\f63f"; }
+.ai-arxiv::before { content: "\e974"; }
+.ai-google-scholar::before { content: "\e9d4"; }
+.ai-orcid::before { content: "\e9d9"; }

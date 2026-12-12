@@ -11,6 +11,8 @@ A Jekyll static site for my academic profile, publications, activities and CV.
 - Navigation: `_data/navigation.yml`
 - Profile and site metadata: `_config.yml`
 - Styling: `assets/css/` and `_sass/`
+- Icon classes: `assets/css/icons.css` (local fonts, limited to current and configured optional profile links)
+- Banner: responsive WebP files in `images/`
 - Theme and mobile profile menu: `assets/js/site.js`
 
 GitHub Pages publishes the site. For local development, run `bundle install` and `bundle exec jekyll serve`.
