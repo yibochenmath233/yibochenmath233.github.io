@@ -5,8 +5,8 @@
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav" aria-label="Main">
         <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg">
-            <a href="{{ profile_url }}#home">{{ site.title }}</a>
+          <li class="masthead__menu-item">
+            <a href="{{ profile_url }}#home" data-label="Home">Home</a>
           </li>
           {% for link in site.data.navigation.main %}
             <li class="masthead__menu-item">
