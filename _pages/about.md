@@ -8,7 +8,11 @@ redirect_from:
 ---
 
 <div style="text-align: center; margin-bottom: 5px;">
-  <img src="https://yibochenmath233.github.io/images/banner.png" style="width: 100%; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+  <picture>
+    <source type="image/webp" srcset="/images/banner-944.webp 944w, /images/banner.webp 1888w"
+            sizes="(min-width: 1280px) 770px, (min-width: 925px) 62vw, 100vw">
+    <img src="/images/banner.png" width="1888" height="560" alt="" style="width: 100%; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+  </picture>
 </div>
 
 # Welcome!
