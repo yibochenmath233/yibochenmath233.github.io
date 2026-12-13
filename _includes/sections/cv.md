@@ -22,6 +22,8 @@
   * GPA: 84.58/100
   * Supervisor: [Jiankai Xu (许建开)](https://mathscinet.ams.org/mathscinet/MRAuthorID/870213)
     
+- <span class="info-row"><span class="info-main"><strong>Hengyang No. 1 High School</strong></span><span class="info-meta">Sep. 2015 - Jun. 2018</span></span>
+
 ## Academic Activities
 * **See [Academic Activities](#activities)**
   
