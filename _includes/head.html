@@ -11,9 +11,16 @@
 <script>
   document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
   {% if page.layout == 'profile' %}
+  var savedLanguage = null;
   try {
-    if (localStorage.getItem('site-language') === 'zh-CN') document.documentElement.lang = 'zh-CN';
+    savedLanguage = localStorage.getItem('site-language');
   } catch (e) {}
+  if (savedLanguage === 'zh-CN' || savedLanguage === 'en') {
+    document.documentElement.lang = savedLanguage;
+  } else {
+    var browserLanguage = navigator.language || navigator.userLanguage || 'en';
+    document.documentElement.lang = /^zh(?:-|$)/i.test(browserLanguage) ? 'zh-CN' : 'en';
+  }
   {% endif %}
 </script>
 
