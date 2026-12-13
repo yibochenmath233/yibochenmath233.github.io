@@ -23,6 +23,8 @@
   * GPA：84.58/100
   * 导师：[许建开（Jiankai Xu）](https://mathscinet.ams.org/mathscinet/MRAuthorID/870213)
 
+- <span class="info-row"><span class="info-main"><strong>衡阳市第一中学</strong></span><span class="info-meta">2015 年 9 月 — 2018 年 6 月</span></span>
+
 ## 学术活动
 {: #zh-cv-activities }
 
