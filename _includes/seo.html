@@ -71,6 +71,10 @@
     "sameAs": [
       "https://www.jyu.fi/en/people/yibo-chen",
       {{ site.author.orcid | jsonify }},
+      {{ site.author.googlescholar | jsonify }},
+      {{ site.author.arxiv | jsonify }},
+      {{ site.author.cvgmt | jsonify }},
+      {{ site.author.zhihu | prepend: "https://www.zhihu.com/people/" | jsonify }},
       {{ site.author.linkedin | prepend: "https://www.linkedin.com/in/" | jsonify }}
     ]
   }
